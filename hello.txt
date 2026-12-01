@@ -1,0 +1,7 @@
+hello git
+learning git
+add stash
+
+stashing the file
+
+add stash
